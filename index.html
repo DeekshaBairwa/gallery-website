@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Home</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- ========== TOP NAVIGATION BAR ========== -->
+    <header class="header">
+        <!-- Left side - Logo (clickable, goes to home) -->
+        <a href="#" class="logo" id="homeBtn">
+            <span class="logo-text">GALLERY</span>
+        </a>
+        
+        <!-- Right side - Navigation tabs -->
+        <nav class="nav-menu">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+    </header>
+
+    
+    <!-- ========== MAIN IMAGE CONTAINER ========== -->
+    <!-- Images rotate in the same place, one at a time -->
+    <div class="main-container">
+        <div class="image-display" id="imageDisplay">
+            <!-- All 10 images will be shown one at a time in this container -->
+            <!-- First image is visible, others are hidden -->
+            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=800&h=800&fit=crop" class="gallery-img active" alt="Album 1" data-index="0" data-name="QALF INFINITY" data-price="€24.99">
+            
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800&h=800&fit=crop" class="gallery-img" alt="Album 2" data-index="1" data-name="IPSÉITÉ" data-price="€22.99">
+            
+            <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=800&h=800&fit=crop" class="gallery-img" alt="Album 3" data-index="2" data-name="LITHOPÉDION" data-price="€21.99">
+            
+            <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=800&h=800&fit=crop" class="gallery-img" alt="Album 4" data-index="3" data-name="BATTERIE FAIBLE" data-price="€23.99">
+            
+            <img src="https://images.unsplash.com/photo-1487180144351-b8472da7d491?w=800&h=800&fit=crop" class="gallery-img" alt="Album 5" data-index="4" data-name="VIE" data-price="€25.99">
+            
+            <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=800&h=800&fit=crop" class="gallery-img" alt="Album 6" data-index="5" data-name="DÉBROUILLARD" data-price="€20.99">
+            
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=800&h=800&fit=crop" class="gallery-img" alt="Album 7" data-index="6" data-name="MACARENA" data-price="€19.99">
+            
+            <img src="https://images.unsplash.com/photo-1415886541506-6efc5e4b1786?w=800&h=800&fit=crop" class="gallery-img" alt="Album 8" data-index="7" data-name="AMNÉSIE" data-price="€22.99">
+            
+            <img src="https://images.unsplash.com/photo-1458560871784-56d23406c091?w=800&h=800&fit=crop" class="gallery-img" alt="Album 9" data-index="8" data-name="Œ" data-price="€24.99">
+            
+            <img src="https://images.unsplash.com/photo-1501612780327-45045538702b?w=800&h=800&fit=crop" class="gallery-img" alt="Album 10" data-index="9" data-name="J'AI MAL" data-price="€21.99">
+        </div>
+    </div>
+
+    
+    <!-- ========== BOTTOM CIRCULAR CONTROL ========== -->
+    <!-- This is the double circular button at the bottom center -->
+    <div class="bottom-control">
+        <!-- Outer circle - contains left, right, and menu buttons -->
+        <div class="outer-circle">
+            <!-- Left arrow button -->
+            <button class="control-btn left-arrow" id="leftBtn">
+                <span>◀◀</span>
+            </button>
+            
+            <!-- Right arrow button -->
+            <button class="control-btn right-arrow" id="rightBtn">
+                <span>▶▶</span>
+            </button>
+            
+            <!-- Menu button -->
+            <button class="control-btn menu" id="menuBtn">
+                <span>menu</span>
+            </button>
+        </div>
+        
+        <!-- Inner circle - clicking this opens the current image details -->
+        <button class="inner-circle" id="innerBtn">
+            <span class="finger-icon"></span>
+        </button>
+    </div>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
